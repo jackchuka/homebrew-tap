@@ -1,27 +1,27 @@
 class Goalias < Formula
   desc 'Instantly standardize Go import aliases across your entire codebase with LSP-powered precision.'
-  version '1.0.15'
+  version '1.0.16'
   homepage 'https://github.com/jackchuka/goalias'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.15/goalias_1.0.15_darwin_arm64.tar.gz'
-      sha256 'a5341481f78577900bb2829e531ae079c470f652a8fcde8effda582b169ebe75'
+      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.16/goalias_1.0.16_darwin_arm64.tar.gz'
+      sha256 '9fbc87cca47d1448fa71a00c745b68505bcdc0d1e52bda6e93752ecb7333ece6'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.15/goalias_1.0.15_darwin_amd64.tar.gz'
-      sha256 '3c953650aee6327484f14244c67e6a942635753fa699549d389fcce583acac3b'
+      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.16/goalias_1.0.16_darwin_amd64.tar.gz'
+      sha256 'dce846c7e9131501697dd2b232326511c942c6128ffcc1f87022540fa9ceb916'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.15/goalias_1.0.15_linux_arm64.tar.gz'
-      sha256 'a2c8e7ed5430791511f70c284374a6fcdb0de23ab0f430c0ce49713674bf185e'
+      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.16/goalias_1.0.16_linux_arm64.tar.gz'
+      sha256 'f37c1ca331c396ce4ac466c6e7fd0e481bb60ba42bce7c1aa44f3ef081f28314'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.15/goalias_1.0.15_linux_amd64.tar.gz'
-      sha256 '07e98898fb778e60ac51cf4da41e5eb89e9906ea4db4e3bd0a79a32f72a2f82b'
+      url 'https://github.com/jackchuka/goalias/releases/download/v1.0.16/goalias_1.0.16_linux_amd64.tar.gz'
+      sha256 '4a90e9c91ae63503e36c083683efac791e5bc94656b4334dee9582ad00826379'
     end
   end
 

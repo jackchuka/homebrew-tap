@@ -1,27 +1,27 @@
 class Ccli < Formula
   desc 'A unified CLI for inspecting your Claude Code installation — MCP servers, skills, rules, projects, and metadata.'
-  version '0.5.4'
+  version '0.5.5'
   homepage 'https://github.com/jackchuka/ccli'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.4/ccli_0.5.4_darwin_arm64.tar.gz'
-      sha256 '555ed87106ecac1a644cd03293d025db05bbf7b972d174fea55d54e24c4d0fc9'
+      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.5/ccli_0.5.5_darwin_arm64.tar.gz'
+      sha256 'ef496ec2266ee95375701fc4984fa8dd75480d90f15c0e10524f967c74b35d72'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.4/ccli_0.5.4_darwin_amd64.tar.gz'
-      sha256 '1a76b1e9822130e8b8f1c6c63da943ef7f3ff111fc5bda2c0203779e947b561f'
+      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.5/ccli_0.5.5_darwin_amd64.tar.gz'
+      sha256 '290594b832ee95049baa890015b37d26c4e8bbe76748d0a3d64d288d23f51900'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.4/ccli_0.5.4_linux_arm64.tar.gz'
-      sha256 '61e40d4ba7526032a24f3560afd1a858e6a1db00234c5801e3ba078f5d861206'
+      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.5/ccli_0.5.5_linux_arm64.tar.gz'
+      sha256 'd8165745b23886f43bab0948cafa25a62bdfada503ef3a0c8fe951a0cf560681'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.4/ccli_0.5.4_linux_amd64.tar.gz'
-      sha256 '30e7a14203d170a15182bf88b98ca3cab037db7f818dc34c9f261f791b011581'
+      url 'https://github.com/jackchuka/ccli/releases/download/v0.5.5/ccli_0.5.5_linux_amd64.tar.gz'
+      sha256 '714463f07815bef0ce9072fd4cabce67d1565a5480c6717fe962bbcc595292f6'
     end
   end
 

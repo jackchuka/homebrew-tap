@@ -1,27 +1,27 @@
 class Gv < Formula
   desc 'Git Vision - monitor multiple git repositories'
-  version '0.1.16'
+  version '0.1.17'
   homepage 'https://github.com/jackchuka/gv'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/gv/releases/download/v0.1.16/gv_0.1.16_darwin_arm64.tar.gz'
-      sha256 '3a139776dbbdd346df3bd5a80ea04e276c46024a4e0c4c22190d0b85cf2cf4db'
+      url 'https://github.com/jackchuka/gv/releases/download/v0.1.17/gv_0.1.17_darwin_arm64.tar.gz'
+      sha256 '10b4ec1e343bc4e24ae4231719e22b299e35e815c44288ffad85a3abab36d9a8'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/gv/releases/download/v0.1.16/gv_0.1.16_darwin_amd64.tar.gz'
-      sha256 '40b975e01c18d628e1902636c9915a5cce6c28b776da137f8bbb88f973485a13'
+      url 'https://github.com/jackchuka/gv/releases/download/v0.1.17/gv_0.1.17_darwin_amd64.tar.gz'
+      sha256 '6813adcaf2ab874dba44bbc789d234c91ae3cab0453fcd3da9ceca9c463e69e4'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/gv/releases/download/v0.1.16/gv_0.1.16_linux_arm64.tar.gz'
-      sha256 'f40ebe7447fb05ff0dd87ccccb0e8163f588aa8f0582162e1270129318870878'
+      url 'https://github.com/jackchuka/gv/releases/download/v0.1.17/gv_0.1.17_linux_arm64.tar.gz'
+      sha256 'e105e3df64825e6a3f3846d5097db10c5035e07becb4400daa14abea84d0392f'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/gv/releases/download/v0.1.16/gv_0.1.16_linux_amd64.tar.gz'
-      sha256 'd219958e26e92133e13c97ebbca96273c7268e37c8a4aa9d668e6ed0145e572e'
+      url 'https://github.com/jackchuka/gv/releases/download/v0.1.17/gv_0.1.17_linux_amd64.tar.gz'
+      sha256 'faa709486d0f0b0f72a2180c99b2438457c29c78ae5b5e91281d917bbc359c68'
     end
   end
 

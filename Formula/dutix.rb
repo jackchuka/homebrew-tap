@@ -1,16 +1,16 @@
 class Dutix < Formula
   desc 'Set default apps, migrate file associations, and manage handlers on macOS'
-  version '0.5.0'
+  version '0.5.1'
   homepage 'https://github.com/jackchuka/dutix'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/dutix/releases/download/v0.5.0/dutix_0.5.0_darwin_arm64.tar.gz'
-      sha256 'b5f93ce1a1f22653a04fbf1a4323df2b47f69e70967ce6e21409379a242926f3'
+      url 'https://github.com/jackchuka/dutix/releases/download/v0.5.1/dutix_0.5.1_darwin_arm64.tar.gz'
+      sha256 '38b20fb09c8ce224154e3dd968e59b675d682eb0bdc206bb1cc681dae85555c7'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/dutix/releases/download/v0.5.0/dutix_0.5.0_darwin_amd64.tar.gz'
-      sha256 '7f82c9cc7147e9afc38c177b9b45d9a48b4ac9bc65684cc88a47fb4ff0adf242'
+      url 'https://github.com/jackchuka/dutix/releases/download/v0.5.1/dutix_0.5.1_darwin_amd64.tar.gz'
+      sha256 'e3a55a6169cb1640732ebef60380c9256928700c60ad76da40394db185e74372'
     end
   end
 

@@ -1,27 +1,27 @@
 class Edinet < Formula
   desc 'A single-binary CLI for EDINET — search, download, and extract Japanese corporate filings from the FSA disclosure system'
-  version '0.2.4'
+  version '0.2.5'
   homepage 'https://github.com/jackchuka/edinet-cli'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.4/edinet_0.2.4_darwin_arm64.tar.gz'
-      sha256 '695a5cb465316aef88e5186ac6a7d2738fa8ffbbde19b94295ce826228c3b16c'
+      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.5/edinet_0.2.5_darwin_arm64.tar.gz'
+      sha256 '4207b9f7356ddc470e515abdd77d760f3d45c9f9a2b39639cdd512ad65d4dbcd'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.4/edinet_0.2.4_darwin_amd64.tar.gz'
-      sha256 '388dbbea63f4f7ca4c68434b3d2bcd2642d609b5562dd8c53cb2b08545174cdc'
+      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.5/edinet_0.2.5_darwin_amd64.tar.gz'
+      sha256 '8d1c80ad946a3b3378e0c61b4ce05598f576f8dd80679efc1c5cfbab2f2328fd'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.4/edinet_0.2.4_linux_arm64.tar.gz'
-      sha256 '7658f1a56376098705f861214379e8b59dce180ce278af82f086b7bde8c02777'
+      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.5/edinet_0.2.5_linux_arm64.tar.gz'
+      sha256 'ff3852486e136ec36308a3188927a9d5246dbbfa0aab8a2ca8f71665ceba0fce'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.4/edinet_0.2.4_linux_amd64.tar.gz'
-      sha256 '944bd48d57d85a58f86b06e41e12d7c4382843531886d9d1fe540c8617cc35ef'
+      url 'https://github.com/jackchuka/edinet-cli/releases/download/v0.2.5/edinet_0.2.5_linux_amd64.tar.gz'
+      sha256 '33087326ddefd592a087b2633ba226de47aca57c93c6061204c493cb254464d7'
     end
   end
 

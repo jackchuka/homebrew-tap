@@ -1,28 +1,28 @@
 class Postura < Formula
   desc 'A deterministic CLI that audits your GitHub enterprise, orgs, and repos against a security baseline you own — rules are data, the bar is per-target.'
-  version '0.4.3'
+  version '0.4.4'
   homepage 'https://github.com/jackchuka/postura'
   license 'MIT'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/postura/releases/download/v0.4.3/postura_0.4.3_darwin_arm64.tar.gz'
-      sha256 '6a09c4ad91878d3440728cff70e5553414bf9464a84bce12b184e82fc3222bbc'
+      url 'https://github.com/jackchuka/postura/releases/download/v0.4.4/postura_0.4.4_darwin_arm64.tar.gz'
+      sha256 'e6ef256e634cc67b22bc5317e51070c2142084fa3edc26a04e196458980b6c45'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/postura/releases/download/v0.4.3/postura_0.4.3_darwin_amd64.tar.gz'
-      sha256 'a16cc3911ce2288be03faf7b0a9eb5c09ce82c4adf28770c61a6f3e8aa43b3d0'
+      url 'https://github.com/jackchuka/postura/releases/download/v0.4.4/postura_0.4.4_darwin_amd64.tar.gz'
+      sha256 '8005f99aba2e0dd159ff0a1779fe71687e02c88c26731f5b50998bb13751f90c'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/postura/releases/download/v0.4.3/postura_0.4.3_linux_arm64.tar.gz'
-      sha256 '3580475416dbf4513da4dfff05efed900427f627f70a902e63ce0768f35e4ea9'
+      url 'https://github.com/jackchuka/postura/releases/download/v0.4.4/postura_0.4.4_linux_arm64.tar.gz'
+      sha256 'e17168cf0ec4650b56f8834e7afeb7e5b50b34b8be2066598f0e4eafbda79c46'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/postura/releases/download/v0.4.3/postura_0.4.3_linux_amd64.tar.gz'
-      sha256 'c66e786ef3efe9f73a7ec0e28713b8b65a95a7cae9215a9f7f485bfd8c68215b'
+      url 'https://github.com/jackchuka/postura/releases/download/v0.4.4/postura_0.4.4_linux_amd64.tar.gz'
+      sha256 '48381f51b1bf53971e60245ba5a0a84289a89169011c3c6e2d8b10d39ba5b82d'
     end
   end
 

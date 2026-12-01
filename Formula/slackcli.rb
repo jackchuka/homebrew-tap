@@ -1,27 +1,27 @@
 class Slackcli < Formula
   desc 'The Slack CLI and MCP server built for LLM-powered agents and programmatic access.'
-  version '0.3.31'
+  version '0.3.32'
   homepage 'https://github.com/jackchuka/slackcli'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.31/slackcli_0.3.31_darwin_arm64.tar.gz'
-      sha256 '84aa7177736810f48782378f5010c9b6f28daa955716975c028c7b1b36d42ae7'
+      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.32/slackcli_0.3.32_darwin_arm64.tar.gz'
+      sha256 'ba9f3589982ec6662c20859c5b026df0f425b694364b239f1ab0cc865413c317'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.31/slackcli_0.3.31_darwin_amd64.tar.gz'
-      sha256 'ccf0f2712701bd3d619e988ec6c860841e1d5fae81ac7e7486bc200c4ccb6eae'
+      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.32/slackcli_0.3.32_darwin_amd64.tar.gz'
+      sha256 'ccbcfc5af360648ba067cbcedfbf2e2fdc072b0460646f1310cce54d852f23d8'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.31/slackcli_0.3.31_linux_arm64.tar.gz'
-      sha256 '78145264969a11397d04ade0e4beda89b3bafe662cf8ba52356c01410cdffe72'
+      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.32/slackcli_0.3.32_linux_arm64.tar.gz'
+      sha256 '06fc678fa493d76445366d6dd82c22337e5e7a4131050ed43815bd1746861269'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.31/slackcli_0.3.31_linux_amd64.tar.gz'
-      sha256 '8df8f20f1a5571950d0e25e336a6caed1491e09566b1f601ce75e063b555f862'
+      url 'https://github.com/jackchuka/slackcli/releases/download/v0.3.32/slackcli_0.3.32_linux_amd64.tar.gz'
+      sha256 'c1a42b563086a29ed847b4d01d32d28b5cd1f63b2aebca1d88fb2f7376d7af68'
     end
   end
 
