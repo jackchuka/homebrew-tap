@@ -1,27 +1,27 @@
 class ConfluenceMd < Formula
   desc 'From Confluence to clean Markdown, images and all, in one command'
-  version '0.3.28'
+  version '0.3.29'
   homepage 'https://github.com/jackchuka/confluence-md'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.28/confluence-md_0.3.28_darwin_arm64.tar.gz'
-      sha256 '7399749384f4fa4ff2169cf83f3c4e129102ca5e2f64af6c915d420a9917d972'
+      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.29/confluence-md_0.3.29_darwin_arm64.tar.gz'
+      sha256 '0bb4bc7335e7518e9edec34375bfc91d6999e6f8fa726c57b3f85c1f9c97bfe8'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.28/confluence-md_0.3.28_darwin_amd64.tar.gz'
-      sha256 '8f8e40b64cd55a5be4cfff2761852a35ca0f3dc03ba2f77f228d52e3c97834a0'
+      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.29/confluence-md_0.3.29_darwin_amd64.tar.gz'
+      sha256 '61f3eaf032f14a2e9f30ee0176703423b8f1659cecb8b480267700f95d5e1b05'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.28/confluence-md_0.3.28_linux_arm64.tar.gz'
-      sha256 '906e77dcec29564da2a73a4fdd09d76fca7628a26bddb1a9d8ae68c9540ebb45'
+      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.29/confluence-md_0.3.29_linux_arm64.tar.gz'
+      sha256 'ee8211dfe3fb6a0468ea38a9e025e288b5aeab56a936b1fc842df55e06d59741'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.28/confluence-md_0.3.28_linux_amd64.tar.gz'
-      sha256 '15472de5b45917d648b9749833e3851ed379ae8cb578bc35ec0de8a30f1fccb9'
+      url 'https://github.com/jackchuka/confluence-md/releases/download/v0.3.29/confluence-md_0.3.29_linux_amd64.tar.gz'
+      sha256 '1c2f08b0789c7623d2a94ea9ccd2a4b9bdcff3763f82aebc35c91b19467290ff'
     end
   end
 
