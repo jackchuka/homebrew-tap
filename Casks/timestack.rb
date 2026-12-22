@@ -1,13 +1,13 @@
 cask "timestack" do
-  version "0.3.30"
+  version "0.3.31"
 
   on_arm do
-    sha256 "1bbc9e35bcc7e3adf8d1381909f658cddd34300162cfe0429f4badd7a7083138"
+    sha256 "afc34021b018072295a672e7ec2b430205ed803f4ff8f3b16111ffe94f0569a6"
 
     url "https://github.com/jackchuka/timestack/releases/download/v#{version}/timestack_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "556a22fef1033d6332815fa30c97d81be1f6c16df95f9782a09c49ac82990ff4"
+    sha256 "f412a02e8962b73024df4cd4632dc8b0f547d59dc221626bdbd4ce690a89894a"
 
     url "https://github.com/jackchuka/timestack/releases/download/v#{version}/timestack_#{version}_x64.dmg"
   end
